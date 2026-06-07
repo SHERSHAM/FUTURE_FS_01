@@ -34,6 +34,10 @@ A modern, premium, fully responsive personal portfolio website built with React,
 
 ### Installation
 
+Visit the live portfolio: **https://shershaportfolio.vercel.app/**
+
+### Local Development
+
 ```bash
 # Install dependencies
 npm install
@@ -41,8 +45,6 @@ npm install
 # Start development server
 npm start
 ```
-
-The site will open at [http://localhost:3000](http://localhost:3000)
 
 ### Build for Production
 
@@ -148,9 +150,8 @@ The portfolio includes:
 ## Contact
 
 - Email: [shershamj@gmail.com](mailto:shershamj@gmail.com)
-- Phone: +91 8289984950
-- GitHub: [github.com](https://github.com)
-- LinkedIn: [linkedin.com](https://linkedin.com)
+- GitHub: [github.com/SHERSHAM](https://github.com/SHERSHAM)
+- LinkedIn: [linkedin.com/in/shersha-m/](https://www.linkedin.com/in/shersha-m/)
 
 ---
 
