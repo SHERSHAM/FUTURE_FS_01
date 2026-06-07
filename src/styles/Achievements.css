@@ -1,0 +1,121 @@
+/* Achievements Section */
+.achievements {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 2rem 2rem;
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(25, 35, 60, 0.9));
+  position: relative;
+  overflow: hidden;
+}
+
+.achievements::before {
+  content: '';
+  position: absolute;
+  bottom: -50%;
+  right: -50%;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(157, 111, 255, 0.1), transparent);
+  z-index: 0;
+}
+
+.achievements-container {
+  max-width: 1200px;
+  position: relative;
+  z-index: 1;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.achievement-card {
+  background: rgba(100, 150, 255, 0.05);
+  border: 1px solid rgba(100, 150, 255, 0.2);
+  border-radius: 15px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.achievement-card:hover {
+  border-color: #6495ff;
+  box-shadow: 0 15px 40px rgba(100, 150, 255, 0.4);
+  transform: translateY(-10px);
+}
+
+.achievement-icon {
+  font-size: 3rem;
+  color: #6495ff;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.achievement-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+}
+
+.achievement-details {
+  color: #6495ff;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.achievement-description {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 1rem 0 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.achievement-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+  padding: 2rem;
+  background: rgba(100, 150, 255, 0.05);
+  border: 1px solid rgba(100, 150, 255, 0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h4 {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #6495ff, #9d6fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 0.5rem 0;
+}
+
+.stat p {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-stats {
+    grid-template-columns: 1fr;
+  }
+}

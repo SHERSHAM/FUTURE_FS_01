@@ -1,70 +1,157 @@
-# Getting Started with Create React App
+# Shersha M - Professional Portfolio Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, premium, fully responsive personal portfolio website built with React, Framer Motion, and advanced animations.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+✨ **Modern Design**
+- Dark luxury theme with blue/purple gradients
+- Glassmorphism effects
+- Smooth animations and transitions
+- Fully responsive (mobile-first design)
 
-### `npm start`
+📱 **Sections**
+- Hero section with animated background
+- About Me with highlights
+- Education timeline
+- Skills with animated cards
+- Featured projects showcase
+- Achievements & statistics
+- Certifications display
+- Career timeline
+- Contact form with EmailJS integration
+- Footer with social links
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🎨 **Technologies Used**
+- React.js 18
+- Framer Motion (animations)
+- React Icons
+- EmailJS (contact form)
+- CSS with glassmorphism effects
+- SEO optimized
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Quick Start
 
-### `npm test`
+### Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+# Install dependencies
+npm install
 
-### `npm run build`
+# Start development server
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The site will open at [http://localhost:3000](http://localhost:3000)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Build for Production
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm run build
+```
 
-### `npm run eject`
+This creates an optimized production build in the `build` folder.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Deployment
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions for:
+- Vercel (Recommended)
+- Netlify
+- GitHub Pages
+- Traditional hosting (AWS, GCP, Azure)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Quick Deploy to Vercel
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm install -g vercel
+vercel
+```
 
-## Learn More
+## Configuration
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### EmailJS Setup
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+To enable contact form emails:
 
-### Code Splitting
+1. Go to [EmailJS](https://www.emailjs.com)
+2. Sign up and create an account
+3. Get your Service ID, Template ID, and Public Key
+4. Update in `src/components/Contact.jsx`:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```javascript
+emailjs.init('YOUR_EMAILJS_PUBLIC_KEY');
+// And update template ID and service ID
+```
 
-### Analyzing the Bundle Size
+### Customize Content
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Edit the data in each component file to customize the portfolio with your information.
 
-### Making a Progressive Web App
+## File Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+shersha-portfolio/
+├── public/
+│   ├── index.html
+│   └── favicon.ico
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Education.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Achievements.jsx
+│   │   ├── Certifications.jsx
+│   │   ├── Timeline.jsx
+│   │   ├── Contact.jsx
+│   │   └── Footer.jsx
+│   ├── styles/
+│   │   └── [Component CSS files]
+│   ├── App.js
+│   ├── App.css
+│   └── index.css
+├── DEPLOYMENT.md
+└── README.md
+```
 
-### Advanced Configuration
+## SEO
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The portfolio includes:
+- Meta descriptions and keywords
+- Open Graph tags
+- Twitter cards
+- Semantic HTML
+- Responsive viewport settings
+- Fast load times (gzipped: ~114 kB)
 
-### Deployment
+## Performance
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- **Gzipped JS**: 114.29 kB
+- **CSS**: 4.3 kB
+- **Optimized animations**: 60 FPS
+- **Mobile optimized**: Fully responsive
+- **Code splitting**: Automated
 
-### `npm run build` fails to minify
+## Browser Support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## License
+
+© 2026 Shersha M. All Rights Reserved.
+
+## Contact
+
+- Email: [shershamj@gmail.com](mailto:shershamj@gmail.com)
+- Phone: +91 8289984950
+- GitHub: [github.com](https://github.com)
+- LinkedIn: [linkedin.com](https://linkedin.com)
+
+---
+
+Built with ❤️ using React and Framer Motion
